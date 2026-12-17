@@ -7,6 +7,26 @@
   <img alt="GitHub all releases" src="https://img.shields.io/github/downloads/rrazgriz/rats/total?color=blue&style=for-the-badge">
 </div>
 
+> [!WARNING]
+> ## RATS is in a state of absentee maintenance.
+> I am not able to provide active development effort toward it for those who choose to use it.
+> I want to do my best to continue to provide this software, and I'm happy to merge PRs and facilitate releases when I can make the time for it.
+> 
+> 
+> _Contributions are welcome_, but:
+> **If you choose to contribute, you'll need to specify the level of AI use involved in your contribution.**
+> I may not be able to accept PRs without this. Ideally, using a reference rating like the [REAL rating](https://www.realgoodai.org/real-rating) would be helpful.
+
+Things that are needed at the moment:
+- Assistance with Unity 6 support
+- PRs that address [Outstanding Issues](https://github.com/rrazgriz/RATS/issues)
+
+If you are looking for alternative tools that are updated more actively, you may consider:
+- [Animator Toolkit](https://tohruthedragon.gumroad.com/l/at) (Paid)
+- [YGDR Animator Editor](https://yergoddamnright.gumroad.com/l/anim-editor) (Free)
+
+I can't vouch for these tools or their featuresets personally, but I know they are worth looking into. I cannot provide guarantees around their AI usage or lack thereof, these concerns are left as an exercise to the user.
+
 ## 📥 Get it from VPM! https://vpm.razgriz.one/ (Make sure to use SDK 3.4.0 or higher!)
 
 ![Animator Window](.github/img/RATS-Animator.png)
@@ -19,9 +39,9 @@ Also includes s-m-k's [Unity Animation Hierarchy Editor](https://github.com/s-m-
 
 ## Installation
 
-Tested on Unity versions:
-- `2019.4.31f1`
-- `2021.3.22f1`
+RATS has been used extensively with Unity `2022.3.22f1` and should work well on other 2022 versions. 2021 and 2019 versions may work. 
+
+Until patches are made, RATS may not work properly or at all with Unity 6 or higher.
 
 ### VRChat Creator Companion
 
